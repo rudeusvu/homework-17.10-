@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Sunnyside agency landing page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .blue{
+      background-image: url(/images/desktop/image-header.jpg);
+      background-size: cover;
+      background-position: center bottom;
+      min-height: 80vh;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+    .lolo{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width:75%;
+      padding: 20px 40px;
+    }
+    .rigth-blue{
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      width: 90px;
+      color: white;
+    }
+    .creatives{
+      display: flex;
+      justify-content: center;
+      color: white;
+    }
+    .rigth-blue button{
+      background-color: white;
+      color: rgb(0, 0, 0);
+      border: 10px;
+      border-radius: 15px;
+    }
+    .blue h4{
+      position: relative;
+    }
+    .second{
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .transform,
+    .egg,
+    .bottle-pink,
+    .standout{
+      width:50%;
+      box-sizing: border-box;
+      min-height: 500px;
+    }
+    .egg img,
+    .bottle-pink img{
+      width:100%;
+      height: 100%;
+    }
+    .transform,
+    .standout {
+      padding:100px 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+ 
+    }
+    .fruits{
+      display: flex;
+      width:100%;
+    }
+    .cherry,
+    .orange{
+      width: 50%;
+      min-height: 600px;
+      padding:350px 50px 50px;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .cherry{
+      background-image: url(/images/desktop/image-graphic-design.jpg);
+      background-size: cover;
+      background-position: center;
+    }
+    .orange{
+      background-image: url(/images/desktop/image-photography.jpg);
+      background-size: cover;
+      background-position: center;
+    }
+    .photos{
+      display: flex;
+      flex-direction: row;
+      width:315px;
+      height: 315px;
+    }
+    .last{
+      background-color: hsl(167, 34%, 41%);
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      padding:70px 0px;
+      color:white
+    }
+    .loogo2{
+      display: flex;
+    }
+    .sod-set{
+      display: flex;
+      gap: 10px;
+    }
+    .client h2 {
+    color: hsl(210, 4%, 67%);
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-bottom: 80px;
+    }
+    .info{
+      padding:100px 0px;
+      text-align: center;
+    }
+    .people{
+      display: flex;
+      justify-content: space-around;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .people1{
+     width:30%;
+     padding:20px;
+    }
+    .people1 img{
+      border-radius: 100px;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="blue">
+
+
+    <div class="creatives">
+      <h1>WE ARE CREATIVES</h1>
+    </div>
+
+    <div class="lolo">
+       <div class="logo">
+      <img src="/images/logo.svg" alt="logo">
+    </div>
+
+    <div class="rigth-blue">
+      <p> About</p>
+      <p>Services</p>
+      <p>Projects</p>
+      <button><h4>CONTACT</h4></button>
+    </div>
+
+    </div>
+
+   
+  </div>
+
+  <div class="second">
+
+    <div class="transform">
+      <h2>Transform you brand</h2>
+        <p>We are a full-service creative agency specializing in helping brands grow fast. 
+        Engage your clients through compelling visuals that do most of the marketing for you.</p>
+
+        <h4>Learn more</h4>
+    </div>
+
+    <div class="egg">
+      <img src="/images/image-transform.jpg" alt="egg">
+    </div>
+
+    <div class="bottle-pink">
+      <img src="/images/desktop/image-stand-out.jpg" alt="pink bootle">
+    </div>
+
+    <div class="standout">
+      <h2>Stand out to the right audience</h2>
+      <p>Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll build and extend your brand in digital places.</p>
+      <h4>Learn more</h4>
+    </div>
+
+    <div class="fruits">
+
+      <div class="cherry">
+        <h3>Graphic Design</h3>
+        <p>Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential clients’ attention.</p>
+      </div>
+
+      <div class="orange">
+        <h3>Photography</h3>
+        <p>Increase your credibility by getting the most stunning, high-quality photos that improve your business image.</p>
+      </div>
+  </div>
+   </div>
+
+
+  <div class="info"> 
+    <div class="client">
+      <h2>Client testimonials
+       </h2>
+    </div>
+    <div class="people">
+      <div class="people1">
+        <img src="/images/image-emily.jpg" alt="emily">
+        <p>We put our trust in Sunnyside and they delivered, making sure our needs were met and deadlines were always hit.</p>
+        <h4>Emily R.</h4>
+        <p>Marketing Director</p>
+      </div>
+
+      <div class="people1">
+        <img src="/images/image-thomas.jpg" alt="Thomas S.">
+        <p>Sunnyside’s enthusiasm coupled with their keen interest in our brand’s success made it a satisfying and enjoyable experience.</p>
+        <h4>Thomas S.</h4>
+        <p>Chief Operating Officer</p>
+      </div>
+
+      <div class="people1">
+        <img src="/images/image-jennie.jpg" alt="Jennie">
+        <p>Incredible end result! Our sales increased over 400% when we worked with Sunnyside. Highly recommended!</p>
+        <h4>Jennie F.</h4>
+        <p>Business Owner</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="photos">
+    <img src="/images/desktop/image-gallery-milkbottles.jpg" alt="milk">
+    <img src="/images/desktop/image-gallery-orange.jpg" alt="orange">
+    <img src="/images/desktop/image-gallery-cone.jpg" alt="">
+    <img src="/images/desktop/image-gallery-sugarcubes.jpg" alt="sugar">
+  </div>
+
+  <div class="last">
+
+    <div class="logo2">
+      <img src="/images/logo.svg" alt="">
+    </div>
+
+    <div class="abb">
+      <p>About</p>
+      <p>Services</p>
+      <p>Projects</p>
+    </div>
+
+    <div class="sod-set">
+      <img src="/images/icon-facebook.svg" alt="facebook">
+      <img src="/images/icon-instagram.svg" alt="insta">
+      <img src="/images/icon-twitter.svg" alt="twitter">
+      <img src="/images/icon-pinterest.svg" alt="pinterest">
+    </div>
+  </div>
+ 
+
+</body>
+</html>
